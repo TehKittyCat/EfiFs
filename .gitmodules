@@ -1,7 +1,8 @@
 [submodule "grub"]
 	path = grub
-	url = https://git.savannah.gnu.org/git/grub.git
+	url = https://github.com/TehKittyCat/grub2.git
 	ignore = dirty
+	branch = tkc-20251025
 [submodule "gnu-efi"]
 	path = gnu-efi
 	url = https://github.com/ncroxon/gnu-efi.git
